@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">FRAMEORA</string>
+    <string name="app_tagline">Find the frame. Capture the moment.</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_challenges">Challenges</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_settings">Settings</string>
+    <string name="permission_camera_title">Camera Access Needed</string>
+    <string name="permission_camera_body">FRAMEORA uses your camera directly to deliver a live viewfinder, AI-guided composition frames, and full-quality local photo capture.</string>
+    <string name="permission_grant_camera">Enable Camera</string>
+    <string name="permission_open_settings">Open App Settings</string>
+    <string name="cd_shutter">Capture photograph</string>
+    <string name="cd_switch_camera">Switch front or rear camera</string>
+    <string name="cd_flash">Toggle flash mode</string>
+    <string name="cd_timer">Cycle self-timer</string>
+    <string name="cd_grid">Toggle composition guide overlay</string>
+    <string name="cd_horizon">Toggle horizon level guide</string>
+    <string name="cd_gallery_thumb">Open personal gallery</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_share">Share photograph</string>
+    <string name="cd_delete">Delete photograph</string>
+    <string name="cd_edit">Open filter studio editor</string>
+    <string name="cd_compare">Hold to compare original and edited</string>
+    <string name="challenge_next">Next Challenge</string>
+    <string name="challenge_skip">Skip</string>
+    <string name="challenge_complete">Complete</string>
+    <string name="challenge_shoot_now">Shoot in Camera</string>
+    <string name="ai_perfect_frame">PERFECT FRAME. READY TO CAPTURE.</string>
+</resources>

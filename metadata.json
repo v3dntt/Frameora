@@ -1,0 +1,6 @@
+{
+  "name": "FRAMEORA",
+  "description": "Find the frame. Capture the moment. AI-guided photography studio with real-time composition matching, curated assignments, and professional offline filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
